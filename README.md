@@ -5,7 +5,9 @@ I'm a **Software & Android Developer** with hands-on experience building native 
 - 🔭 **Core Strengths:** Native Android Development (Kotlin, Java), Problem Solving & Product Implementation
 - 🌱 **Currently Exploring:** Python, Applied AI / LLM Integration, Prompt Engineering & Data Fundamentals
 - 🧪 **Engineering Focus:** Clean UI/UX, Vietnamese Text Normalization, Background Services & Unit Testing
-- 📫 **Contact:** [lethuytrangk31@gmail.com](mailto:lethuytrangk31@gmail.com)
+- 📫 **Contact:**
+  [![Gmail](https://img.shields.io/badge/Email-lethuytrangk31%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&to=lethuytrangk31@gmail.com)
+  [![Facebook](https://img.shields.io/badge/Facebook-Trang%20Lê-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/share/1CPTAapEor/?mibextid=wwXIfr)
 
 ---
 
@@ -33,6 +35,3 @@ I'm a **Software & Android Developer** with hands-on experience building native 
 | **[SmartAlarm](https://github.com/trangltk5/SmartAlarm)** | Java, Android SDK, JSON | Smart alarm system using `AlarmManager`, Foreground `AlarmService`, `BootReceiver`, lock-screen UI, and dynamic Math/Sequence challenges |
 | **[EMenu](https://github.com/trangltk5/EMenu)** | Java, RecyclerView, Glide | Digital restaurant menu with custom add-item dialog, Glide image caching, and `ActivityResultContracts` media picker |
 | **[DapChuot](https://github.com/trangltk5/DapChuot)** | Java, Handler, CountDownTimer | 3×3 Whac-A-Mole game managing real-time timers, loop scheduling, and Play/Pause/Reset state machine |
-
----
-
