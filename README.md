@@ -6,7 +6,6 @@ I'm a **Software & Android Developer** with hands-on experience building native 
 - 🌱 **Currently Exploring:** Python, Applied AI / LLM Integration, Prompt Engineering & Data Fundamentals
 - 🧪 **Engineering Focus:** Clean UI/UX, Vietnamese Text Normalization, Background Services & Unit Testing
 - 📫 **Contact:** [lethuytrangk31@gmail.com](mailto:lethuytrangk31@gmail.com)
-
 ---
 
 ### 🛠 Tech Stack
