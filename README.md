@@ -5,7 +5,8 @@ I'm a **Software & Android Developer** with hands-on experience building native 
 - 🔭 **Core Strengths:** Native Android Development (Kotlin, Java), Problem Solving & Product Implementation
 - 🌱 **Currently Exploring:** Python, Applied AI / LLM Integration, Prompt Engineering & Data Fundamentals
 - 🧪 **Engineering Focus:** Clean UI/UX, Vietnamese Text Normalization, Background Services & Unit Testing
-📫 Contact: lethuytrangk31@gmail.com · Facebook
+- 📫 **Contact:** [lethuytrangk31@gmail.com](https://mail.google.com/mail/?view=cm&to=lethuytrangk31@gmail.com) ·
+                  [Facebook](https://www.facebook.com/share/1CPTAapEor/?mibextid=wwXIfr)
 
 ---
 
